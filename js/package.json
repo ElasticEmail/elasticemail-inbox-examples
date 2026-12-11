@@ -1,0 +1,8 @@
+{
+  "name": "elasticemail-inbox-js-examples",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@elasticemail/elasticemail-inbox-client": "^1.0.0"
+  }
+}

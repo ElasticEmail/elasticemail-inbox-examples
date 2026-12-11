@@ -1,0 +1,19 @@
+require 'ElasticEmailInbox'
+
+api_key = ENV['INBOX_API_KEY']
+abort 'Set INBOX_API_KEY to an Elastic Email Inbox API key.' if api_key.to_s.empty?
+ElasticEmailInbox.configure { |config| config.access_token = api_key }
+
+url = ENV.fetch('WEBHOOK_URL')
+
+webhooks = ElasticEmailInbox::WebhooksApi.new
+created = webhooks.create_webhook(
+  ElasticEmailInbox::CreateWebhookRequest.new(
+    url: url,
+    event_types: ['message.received', 'message.failed'],
+    description: 'Order desk'
+  )
+).data
+puts "Webhook #{created.id} created."
+# Shown only now. Store it as INBOX_WEBHOOK_SECRET for verifyWebhook.rb.
+puts "Signing secret: #{created.secret}"

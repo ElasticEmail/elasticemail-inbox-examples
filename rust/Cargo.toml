@@ -1,0 +1,60 @@
+[package]
+name = "elasticemail-inbox-examples"
+version = "0.0.0"
+edition = "2021"
+publish = false
+autobins = false
+
+[dependencies]
+ElasticEmailInbox = "1"
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+uuid = { version = "1", features = ["v4"] }
+
+[[bin]]
+name = "listInboxes"
+path = "listInboxes.rs"
+
+[[bin]]
+name = "listOpenConversations"
+path = "listOpenConversations.rs"
+
+[[bin]]
+name = "readConversation"
+path = "readConversation.rs"
+
+[[bin]]
+name = "sendEmail"
+path = "sendEmail.rs"
+
+[[bin]]
+name = "replyAndAddNote"
+path = "replyAndAddNote.rs"
+
+[[bin]]
+name = "bulkUpdateConversations"
+path = "bulkUpdateConversations.rs"
+
+[[bin]]
+name = "searchMessages"
+path = "searchMessages.rs"
+
+[[bin]]
+name = "createWebhook"
+path = "createWebhook.rs"
+
+[[bin]]
+name = "verifyWebhook"
+path = "verifyWebhook.rs"
+
+[[bin]]
+name = "followEvents"
+path = "followEvents.rs"
+
+[[bin]]
+name = "addDomain"
+path = "addDomain.rs"
+
+[[bin]]
+name = "handleErrors"
+path = "handleErrors.rs"

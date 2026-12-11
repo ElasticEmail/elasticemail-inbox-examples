@@ -1,0 +1,16 @@
+{
+  "name": "elasticemail-inbox-ts-angular-examples",
+  "private": true,
+  "type": "module",
+  "description": "Runs one example with Angular's injector and no app: npx tsx run.ts listInboxes.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@angular/common": "^19.0.0",
+    "@angular/compiler": "^19.0.0",
+    "@angular/core": "^19.0.0",
+    "@angular/platform-browser": "^19.0.0",
+    "@elasticemail/elasticemail-inbox-client-ts-angular": "^1.0.0",
+    "rxjs": "^7.4.0",
+    "tsx": "^4.20.0"
+  }
+}

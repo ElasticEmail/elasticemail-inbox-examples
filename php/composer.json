@@ -1,0 +1,9 @@
+{
+    "name": "elasticemail/elasticemail-inbox-php-examples",
+    "description": "Examples for the Elastic Email Inbox PHP SDK",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "elasticemail/elasticemail-inbox-php": "^1.0"
+    }
+}

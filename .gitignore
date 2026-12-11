@@ -1,0 +1,13 @@
+node_modules/
+vendor/
+target/
+.venv/
+__pycache__/
+bin/
+obj/
+.env
+# fetched by the bash, java and perl setup steps
+bash/ElasticEmailInbox
+bash/webhooks.sh
+java/elasticemail-inbox-java/
+perl/elasticemail-inbox-perl/

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Inbox support (chat)
+    url: https://inbox.elasticemail.com
+    about: The fastest way to get help with your account, inboxes, domains or API questions.
+  - name: OpenAPI document
+    url: https://api.inbox.elasticemail.com/v1/openapi.json
+    about: Every operation, its scopes, limits and error codes.
+  - name: MCP server
+    url: https://github.com/ElasticEmail/elasticemail-inbox-mcp
+    about: Use the same API key from Claude, Cursor and other MCP clients.
